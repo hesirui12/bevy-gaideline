@@ -1,0 +1,5 @@
+questions = [
+  { prompt = "ECS 的全称是什么？ What does ECS stand for?", options = ["A. Entity Component System", "B. Event Control System", "C. Engine Config System", "D. Entity Compile System"], answer = 0 },
+  { prompt = "在 Bevy 中，组件通常用什么表示？ How are components represented in Bevy?", options = ["A. 实现 Component trait 的 Rust 结构体 Rust structs implementing Component", "B. 普通函数 Normal functions", "C. 资源 Resources", "D. 实体 Entities"], answer = 0 },
+  { prompt = "Bevy 的系统是什么？ What is a Bevy system?", options = ["A. 普通 Rust 函数 A normal Rust function", "B. 一个结构体 A struct", "C. 一个宏 A macro", "D. 一个插件 A plugin"], answer = 0 },
+]

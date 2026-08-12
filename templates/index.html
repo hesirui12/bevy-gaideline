@@ -1,0 +1,60 @@
+{% extends "layouts/base.html" %}
+{% block theme %}light-mode{% endblock theme %}
+{% block content %}
+  <div class="media-content">
+    <picture class="themed-picture">
+      <img class="bevy-logo-header themed-picture__light"
+           src="/assets/bevy_logo_dark-inverted.svg"
+           alt="Bevy logo"
+           width="520"
+           height="130" />
+      <img class="bevy-logo-header themed-picture__dark"
+           src="/assets/bevy_logo_dark.svg"
+           alt="Bevy logo"
+           width="520"
+           height="130" />
+    </picture>
+    <h1>Bevy 入门教程</h1>
+    <p>
+      这个网站使用 Bevy 官方网站的 Zola 模板、Sass 样式和 GitHub Actions 工作流搭建。
+      这里已还原官方 Quick Start 的完整左侧菜单页面，并额外保留 3 道随堂选择题。
+    </p>
+    <div class="item-grid item-grid--two-cols">
+      <a class="link-card" href="/learn/quick-start/introduction/">
+        <div class="link-card__img-wrapper">
+          <img class="link-card__img"
+               src="/assets/book.svg"
+               alt="Bevy Quick Start"
+               width="180"
+               height="190" />
+        </div>
+        <div class="link-card__content">
+          <h2 class="link-card__title">Bevy Quick Start</h2>
+          <div class="link-card__subtitle">官方入门教程</div>
+          <p class="link-card__description">从 Introduction 开始，还原 Getting Started、Next Steps 和 Troubleshooting 等全部左侧菜单页面。</p>
+        </div>
+      </a>
+      <a class="link-card" href="/learn/quick-start/getting-started/bevy-ecs-tutorial/">
+        <div class="link-card__img-wrapper">
+          <img class="link-card__img"
+               src="/assets/q_and_a.svg"
+               alt="随堂练习"
+               width="180"
+               height="190" />
+        </div>
+        <div class="link-card__content">
+          <h2 class="link-card__title">随堂练习</h2>
+          <div class="link-card__subtitle">3 道选择题</div>
+          <p class="link-card__description">围绕 App、World、ECS 和 Plugin 教程内容生成 3 道交互式选择题。</p>
+        </div>
+      </a>
+    </div>
+    <h2>你会学到</h2>
+    <ul>
+      <li>通过官方 Quick Start 页面完成 Bevy 环境搭建。</li>
+      <li>阅读 Apps、ECS、Plugins 和 Resources 官方教程。</li>
+      <li>查看 Next Steps、Plugin Development 和 Troubleshooting。</li>
+      <li>在随堂练习中完成 3 道选择题。</li>
+    </ul>
+  </div>
+{% endblock content %}

@@ -1,0 +1,5 @@
+questions = [
+  { prompt = "如何把 Bevy 添加到 Rust 项目？ How do you add Bevy to a Rust project?", options = ["A. cargo add bevy", "B. cargo install bevy", "C. cargo init bevy", "D. cargo build bevy"], answer = 0 },
+  { prompt = "官方示例如何运行？ How do you run an official Bevy example?", options = ["A. cargo run --example breakout", "B. cargo add breakout", "C. cargo install breakout", "D. cargo test breakout"], answer = 0 },
+  { prompt = "当前教程使用的 Bevy 版本示例是哪一项？ Which Bevy version is used in this tutorial?", options = ["A. 0.19", "B. 0.10", "C. 1.0", "D. 0.1"], answer = 0 },
+]

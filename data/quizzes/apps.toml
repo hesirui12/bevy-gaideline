@@ -1,0 +1,5 @@
+questions = [
+  { prompt = "在 App 中保存实体、组件和资源的结构是哪一个？ Which structure stores entities, components, and resources?", options = ["A. World", "B. Schedule", "C. Plugin", "D. Event"], answer = 0 },
+  { prompt = "哪一行代码会引入 Bevy 的常用 API？ Which line imports Bevy's common API?", options = ["A. use bevy::prelude::*;", "B. use std::io;", "C. cargo add bevy", "D. #[derive(Component)]"], answer = 0 },
+  { prompt = "App::new().run() 创建的是什么？ What does App::new().run() create?", options = ["A. 一个空的 Bevy 应用 An empty Bevy app", "B. 一个窗口 A window", "C. 一个精灵 A sprite", "D. 一个音频文件 An audio file"], answer = 0 },
+]

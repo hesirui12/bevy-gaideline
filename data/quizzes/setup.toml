@@ -1,0 +1,5 @@
+questions = [
+  { prompt = "Bevy 的最低支持 Rust 版本（MSRV）是什么？ What is Bevy's MSRV?", options = ["A. 最新稳定版 The latest stable release", "B. 最新 nightly Nightly", "C. Rust 1.70", "D. Rust 2018 edition"], answer = 0 },
+  { prompt = "在 Windows 上通常需要安装什么来满足 Bevy 的编译依赖？ What should you install on Windows for Bevy dependencies?", options = ["A. Visual Studio C++ Build Tools", "B. Homebrew", "C. apt-get", "D. pacman"], answer = 0 },
+  { prompt = "为什么建议在 Cargo.toml 中配置 profile.dev 优化？ Why configure profile.dev optimizations?", options = ["A. 改善调试构建性能 Improve debug build performance", "B. 删除所有依赖 Remove all dependencies", "C. 禁用编译器 Disable the compiler", "D. 自动发布游戏 Auto-publish the game"], answer = 0 },
+]

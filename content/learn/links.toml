@@ -1,0 +1,4 @@
+links = [
+  { title = "Bevy Quick Start", subtitle = "官方入门教程", description = "恢复官方全部左侧菜单页面：Introduction、Getting Started、Next Steps、Troubleshooting 等。", url = "/learn/quick-start/introduction", image = "/assets/book.svg", image_alt = "Bevy Quick Start" },
+  { title = "随堂练习", subtitle = "3 道选择题", description = "基于 App、World、ECS 和 Plugin 教程内容整理的交互式选择题。", url = "/learn/quick-start/getting-started/bevy-ecs-tutorial", image = "/assets/q_and_a.svg", image_alt = "随堂练习" },
+]

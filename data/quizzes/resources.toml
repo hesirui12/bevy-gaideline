@@ -1,0 +1,5 @@
+questions = [
+  { prompt = "Bevy 中表示“全局唯一数据”的类型是什么？ What represents globally unique data in Bevy?", options = ["A. Resource 资源", "B. Component 组件", "C. Entity 实体", "D. Schedule 调度"], answer = 0 },
+  { prompt = "Res 和 ResMut 分别提供什么访问权限？ What access do Res and ResMut provide?", options = ["A. 只读和可变读访问 Read and mutable access", "B. 创建实体 Spawn entities", "C. 渲染窗口 Render windows", "D. 删除插件 Remove plugins"], answer = 0 },
+  { prompt = "Timer 在教程中用来做什么？ What is Timer used for in this tutorial?", options = ["A. 控制问候系统的执行频率 Control greeting frequency", "B. 编译代码 Compile code", "C. 创建窗口 Create windows", "D. 加载贴图 Load textures"], answer = 0 },
+]

@@ -1,0 +1,5 @@
+questions = [
+  { prompt = "Bevy 的引擎功能通常以什么形式实现？ How are Bevy engine features implemented?", options = ["A. Plugin 插件", "B. 独立可执行文件 Standalone executables", "C. JSON 配置 JSON config", "D. Web 服务 Web services"], answer = 0 },
+  { prompt = "DefaultPlugins 是什么？ What is DefaultPlugins?", options = ["A. 一个 PluginGroup 插件组 A PluginGroup", "B. 一个 Component 组件 A Component", "C. 一个 System 系统 A System", "D. 一个 Resource 资源 A Resource"], answer = 0 },
+  { prompt = "实现自定义 Plugin 需要实现哪个方法？ Which method must a Plugin implement?", options = ["A. fn build(&self, app: &mut App)", "B. fn run(&self)", "C. fn spawn(&self)", "D. fn query(&self)"], answer = 0 },
+]

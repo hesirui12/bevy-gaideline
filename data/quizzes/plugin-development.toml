@@ -1,0 +1,5 @@
+questions = [
+  { prompt = "Bevy 插件推荐使用什么许可证？ Which license is recommended for Bevy plugins?", options = ["A. MIT 和 Apache 2.0 双许可证 MIT and Apache 2.0", "B. 仅 GPL GPL only", "C. 专有许可证 Proprietary", "D. 公有领域 Public domain"], answer = 0 },
+  { prompt = "插件依赖 Bevy 时推荐怎么做？ How should a plugin depend on Bevy?", options = ["A. default-features = false 并按需启用特性 default-features = false and enable needed features", "B. 启用全部特性 Enable all features", "C. 不写 Cargo.toml Omit Cargo.toml", "D. 只使用 nightly Only use nightly"], answer = 0 },
+  { prompt = "为什么插件应保持较小依赖面？ Why should plugins keep a small dependency surface?", options = ["A. 缩短编译时间 Shorten build times", "B. 增加游戏体积 Increase game size", "C. 强制使用 GPU Force GPU use", "D. 禁用测试 Disable tests"], answer = 0 },
+]

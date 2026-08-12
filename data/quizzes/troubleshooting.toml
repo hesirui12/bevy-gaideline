@@ -1,0 +1,5 @@
+questions = [
+  { prompt = "“Unable to find a GPU” 通常表示什么？ What does “Unable to find a GPU” usually mean?", options = ["A. 缺少或未正确安装图形驱动 Missing or incorrect graphics drivers", "B. 缺少 Rust 编译器 Missing Rust compiler", "C. 缺少 Cargo Missing Cargo", "D. 缺少资产文件 Missing asset files"], answer = 0 },
+  { prompt = "VSCode 中调试动态链接 Bevy 程序报 0xc0000135，常见原因是什么？ What is a common cause of 0xc0000135 in VSCode?", options = ["A. 运行时库没有正确加载 Runtime libraries not loaded correctly", "B. GPU 驱动版本太低 GPU driver too old", "C. 网络连接断开 Network disconnected", "D. 许可证过期 License expired"], answer = 0 },
+  { prompt = "为 wasm32 构建 getrandom 时，常用修复方式是什么？ How do you usually fix getrandom on wasm32?", options = ["A. 启用 wasm_js feature", "B. 删除 getrandom 依赖 Remove getrandom", "C. 改用 C++ Use C++", "D. 安装浏览器 Install a browser"], answer = 0 },
+]

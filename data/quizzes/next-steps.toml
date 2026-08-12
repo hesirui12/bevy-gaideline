@@ -1,0 +1,5 @@
+questions = [
+  { prompt = "官方认为学习 Bevy 功能最好的方式是什么？ What is the best way to learn Bevy features?", options = ["A. 官方示例 Official examples", "B. 只看新闻 Read news only", "C. 跳过文档 Skip docs", "D. 删除示例 Delete examples"], answer = 0 },
+  { prompt = "Breakout 在教程中指的是什么？ What is Breakout in the tutorial?", options = ["A. 一个官方示例 An official example", "B. 一个插件 A plugin", "C. 一个资源包 An asset pack", "D. 一篇新闻 A news post"], answer = 0 },
+  { prompt = "Bevy API 文档可以在哪里查看？ Where can you find Bevy API docs?", options = ["A. docs.rs/bevy", "B. crates.io 首页 The crates.io homepage", "C. 引擎源码注释 Engine source comments", "D. GitHub Issues"], answer = 0 },
+]

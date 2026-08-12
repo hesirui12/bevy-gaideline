@@ -1,0 +1,30 @@
+# The URL the site will be built for
+base_url = "/"
+
+# Used for the Atom feed
+title = "Bevy 入门教程"
+
+description = "基于 Bevy 官方网站的样式与构建方式制作的入门教程网站"
+
+# Whether to automatically compile all Sass files in the sass directory
+compile_sass = true
+
+# When set to "true", the generated HTML files are minified.
+minify_html = true
+
+# Whether to build a search index to be used later on by a JavaScript library
+build_search_index = true
+
+generate_feeds = false
+
+[markdown.highlighting]
+
+theme = "bevy-syntax-theme"
+
+extra_themes = ["themes/bevy-syntax-theme.json"]
+extra_grammars = ["grammars/ron.json"]
+
+# error_on_missing_language = true
+
+[extra]
+github_repo = "https://github.com/bevyengine/bevy"

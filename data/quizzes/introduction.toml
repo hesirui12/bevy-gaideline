@@ -1,0 +1,5 @@
+questions = [
+  { prompt = "Bevy 是什么？ What is Bevy?", options = ["A. Rust 游戏引擎 A Rust game engine", "B. C++ 游戏引擎 A C++ game engine", "C. JavaScript 库 A JavaScript library", "D. Python 框架 A Python framework"], answer = 0 },
+  { prompt = "Bevy 的架构主要基于哪种模式？ Which paradigm is Bevy based on?", options = ["A. ECS 实体组件系统 Entity Component System", "B. MVC 模型视图控制器 Model View Controller", "C. REST 接口 REST API", "D. Actor 模型 Actor model"], answer = 0 },
+  { prompt = "Bevy 采用哪种开源许可证？ What license does Bevy use?", options = ["A. MIT 或 Apache 2.0 MIT or Apache 2.0", "B. 仅 GPL GPL only", "C. 专有许可证 Proprietary", "D. 仅 BSD BSD only"], answer = 0 },
+]

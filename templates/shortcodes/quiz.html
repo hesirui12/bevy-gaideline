@@ -1,0 +1,24 @@
+{% set quiz = load_data(path="data/quizzes/" ~ id ~ ".toml") %}
+<div class="quiz" data-quiz>
+  <h2>随堂选择题 Quiz</h2>
+  <ol class="quiz__questions">
+    {% for question in quiz.questions %}
+    <li class="quiz__question" data-question>
+      <p class="quiz__prompt">{{ question.prompt }}</p>
+      {% for option in question.options %}
+      <label class="quiz__option"{% if loop.index0 == question.answer %} data-correct="true"{% endif %}>
+        <input type="radio" name="quiz-{{ id }}-{{ loop.index }}" value="{{ loop.index0 }}">
+        <span>{{ option }}</span>
+      </label>
+      {% endfor %}
+      <div class="quiz__actions">
+        <button class="button button--blue quiz__check" type="button" data-check>检查 Check</button>
+      </div>
+      <p class="quiz__feedback" data-feedback role="status"></p>
+    </li>
+    {% endfor %}
+  </ol>
+  <div class="quiz__actions">
+    <button class="button quiz__reset" type="button" data-reset>重新作答 Reset</button>
+  </div>
+</div>
