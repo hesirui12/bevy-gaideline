@@ -1,5 +1,5 @@
 # The URL the site will be built for
-base_url = "/"
+base_url = "https://hesirui.apexyun.cn/bevy-gaideline"
 
 # Used for the Atom feed
 title = "Bevy 入门教程"

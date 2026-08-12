@@ -487,9 +487,9 @@ Now that we have our Bevy project set up, we're ready to start making our first 
 现在 Bevy 项目已经配置完成，我们可以开始制作第一个 Bevy 应用了！
 
 {% callout(type="note") %}
-If something went wrong, check out our [troubleshooting section](/learn/quick-start/troubleshooting/) or [ask for help on our Discord](https://discord.gg/bevy).
+If something went wrong, check out our [troubleshooting section](../../troubleshooting/) or [ask for help on our Discord](https://discord.gg/bevy).
 
-如果出现问题，可以查看[故障排查章节](/learn/quick-start/troubleshooting/)或到 [Discord](https://discord.gg/bevy) 寻求帮助。
+如果出现问题，可以查看[故障排查章节](../../troubleshooting/)或到 [Discord](https://discord.gg/bevy) 寻求帮助。
 {% end %}
 
 {{ quiz(id="setup") }}

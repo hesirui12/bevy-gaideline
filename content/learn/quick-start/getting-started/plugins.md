@@ -18,7 +18,7 @@ Those not contributed back into Bevy and instead released separately are third-p
 
 没有回馈到 Bevy、而是单独发布的插件称为第三方插件。它们由社区开发者创建，方便易用，能帮你避免重复造轮子。使用第三方插件只需要：
 
-1. Find a third party Bevy plugin (like those at the [Assets page](/assets)). / 找到第三方 Bevy 插件，例如 [Assets 页面](/assets) 中的插件。
+1. Find a third party Bevy plugin (like those at the [Assets page](https://bevy.org/assets/)). / 找到第三方 Bevy 插件，例如 [Assets 页面](https://bevy.org/assets/) 中的插件。
 2. Add it to your `Cargo.toml` as a crate under `[dependencies]`. / 把它作为 crate 添加到 `Cargo.toml` 的 `[dependencies]` 下。
 3. Import the code definitions (like `use third_party::prelude::*;`) from the crate to add the items to your workspace. / 从 crate 引入代码定义，例如 `use third_party::prelude::*;`。
 4. Add the plugin to your app (like `app.add_plugins(third_party_plugin)`). / 把插件加入应用，例如 `app.add_plugins(third_party_plugin)`。

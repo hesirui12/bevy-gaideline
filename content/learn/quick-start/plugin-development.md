@@ -175,9 +175,9 @@ crate 发布到 [crates.io](https://crates.io) 后，可以在 `README.md` 中�
 
 ## Promotion / 推广插件
 
-You can promote your plugin in Bevy's [communities](/community):
+You can promote your plugin in Bevy's [communities](https://bevy.org/community):
 
-你可以在 Bevy 的[社区](/community)中推广插件：
+你可以在 Bevy 的[社区](https://bevy.org/community)中推广插件：
 
 - Add it as an [Asset on the official website](https://github.com/bevyengine/bevy-assets). / 把它作为 [Asset 添加到官方网站](https://github.com/bevyengine/bevy-assets)。
 - Announce it on [Discord](https://discord.gg/bevy), in the `#crates` channel. / 在 [Discord](https://discord.gg/bevy) 的 `#crates` 频道发布。

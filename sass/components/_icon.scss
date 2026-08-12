@@ -31,8 +31,8 @@
   &--#{nth($icon, 1)} {
     height: var(--icon-height);
     width: calc(var(--icon-height) * #{$ratio});
-    -webkit-mask-image: url("/assets/icon-#{nth($icon, 1)}.svg");
-    mask-image: url("/assets/icon-#{nth($icon, 1)}.svg");
+    -webkit-mask-image: url("assets/icon-#{nth($icon, 1)}.svg");
+    mask-image: url("assets/icon-#{nth($icon, 1)}.svg");
   }
 }
 }

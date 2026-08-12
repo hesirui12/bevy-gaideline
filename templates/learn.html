@@ -3,10 +3,10 @@
   {% set learn_links = load_data(path="content/learn/links.toml") %}
   <div class="padded-content item-grid item-grid--two-cols">
     {% for link in learn_links.links %}
-      <a class="link-card" href="{{ link.url }}">
+      <a class="link-card" href="{{ config.base_url }}{{ link.url }}">
         <div class="link-card__img-wrapper">
           <img class="link-card__img"
-                src="{{ link.image }}"
+                src="{{ config.base_url }}{{ link.image }}"
                 alt="{{ link.image_alt }}"
                 width="180"
                 height="190" />

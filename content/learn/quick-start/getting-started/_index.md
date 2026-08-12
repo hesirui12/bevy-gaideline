@@ -21,9 +21,9 @@ After this, the rest of this section will focus on helping you setup your develo
 ## Installing Bevy / 安装 Bevy
 
 {% callout(type="info") %}
-Bevy is built in pure Rust, which gives us the benefit of only needing a working Rust installation to get start with the engine itself. However, additional operating system specific dependencies are needed when we want to interact with different parts of our system, like creating application windows, playing audio, or reading input from peripherals. For these additional dependencies, please see the [Installing OS Dependencies](/learn/quick-start/getting-started/setup/#installing-os-dependencies) section on the Setup page.
+Bevy is built in pure Rust, which gives us the benefit of only needing a working Rust installation to get start with the engine itself. However, additional operating system specific dependencies are needed when we want to interact with different parts of our system, like creating application windows, playing audio, or reading input from peripherals. For these additional dependencies, please see the [Installing OS Dependencies](setup/#installing-os-dependencies) section on the Setup page.
 
-Bevy 使用纯 Rust 编写，因此只需要一个可用的 Rust 环境就能开始使用引擎本身。不过，当我们要创建窗口、播放音频或读取外设输入时，还需要安装一些操作系统级依赖。具体依赖请查看 Setup 页面中的 [Installing OS Dependencies](/learn/quick-start/getting-started/setup/#installing-os-dependencies) 部分。
+Bevy 使用纯 Rust 编写，因此只需要一个可用的 Rust 环境就能开始使用引擎本身。不过，当我们要创建窗口、播放音频或读取外设输入时，还需要安装一些操作系统级依赖。具体依赖请查看 Setup 页面中的 [Installing OS Dependencies](setup/#installing-os-dependencies) 部分。
 {% end %}
 
 Bevy is [available as a library on crates.io](https://crates.io/crates/bevy).

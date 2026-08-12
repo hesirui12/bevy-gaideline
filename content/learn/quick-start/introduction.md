@@ -37,9 +37,9 @@ Bevy is [built in the open by volunteers](https://bevy.org/learn/contribute/intr
 
 Bevy 由志愿者使用 [Rust 编程语言](https://www.rust-lang.org/) 公开协作开发。代码免费开源，因为我们相信开发者应当完全拥有自己的工具。
 
-For a more in-depth introduction, check out the [Introducing Bevy](/news/introducing-bevy/) blog post.
+For a more in-depth introduction, check out the [Introducing Bevy](https://bevy.org/news/introducing-bevy/) blog post.
 
-想进一步了解 Bevy，可以阅读 [Introducing Bevy](/news/introducing-bevy/) 这篇博客文章。
+想进一步了解 Bevy，可以阅读 [Introducing Bevy](https://bevy.org/news/introducing-bevy/) 这篇博客文章。
 
 {% callout(type="warning") %}
 

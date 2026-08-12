@@ -4,12 +4,12 @@
   <div class="media-content">
     <picture class="themed-picture">
       <img class="bevy-logo-header themed-picture__light"
-           src="/assets/bevy_logo_dark-inverted.svg"
+           src="{{ config.base_url }}/assets/bevy_logo_dark-inverted.svg"
            alt="Bevy logo"
            width="520"
            height="130" />
       <img class="bevy-logo-header themed-picture__dark"
-           src="/assets/bevy_logo_dark.svg"
+           src="{{ config.base_url }}/assets/bevy_logo_dark.svg"
            alt="Bevy logo"
            width="520"
            height="130" />
@@ -20,10 +20,10 @@
       这里已还原官方 Quick Start 的完整左侧菜单页面，并额外保留 3 道随堂选择题。
     </p>
     <div class="item-grid item-grid--two-cols">
-      <a class="link-card" href="/learn/quick-start/introduction/">
+      <a class="link-card" href="{{ config.base_url }}/learn/quick-start/introduction/">
         <div class="link-card__img-wrapper">
           <img class="link-card__img"
-               src="/assets/book.svg"
+               src="{{ config.base_url }}/assets/book.svg"
                alt="Bevy Quick Start"
                width="180"
                height="190" />
@@ -34,10 +34,10 @@
           <p class="link-card__description">从 Introduction 开始，还原 Getting Started、Next Steps 和 Troubleshooting 等全部左侧菜单页面。</p>
         </div>
       </a>
-      <a class="link-card" href="/learn/quick-start/getting-started/bevy-ecs-tutorial/">
+      <a class="link-card" href="{{ config.base_url }}/learn/quick-start/getting-started/bevy-ecs-tutorial/">
         <div class="link-card__img-wrapper">
           <img class="link-card__img"
-               src="/assets/q_and_a.svg"
+               src="{{ config.base_url }}/assets/q_and_a.svg"
                alt="随堂练习"
                width="180"
                height="190" />

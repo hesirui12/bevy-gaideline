@@ -14,10 +14,10 @@
     {% endif %}
   {% endfor %}
 
-  <script src="/optional-helpers.js"></script>
-  <script defer src="/highlight-intrapage-link.js"></script>
-  <script defer src="/clipboard.js"></script>
-  <script defer src="/quiz.js"></script>
+  <script src="{{ config.base_url }}/optional-helpers.js"></script>
+  <script defer src="{{ config.base_url }}/highlight-intrapage-link.js"></script>
+  <script defer src="{{ config.base_url }}/clipboard.js"></script>
+  <script defer src="{{ config.base_url }}/quiz.js"></script>
 {% endblock head_extensions %}
 
 {% block mobile_page_menu %}
@@ -106,7 +106,7 @@
         <nav class="docs-footer__nav">
           {% if next_page %}
             <a class="docs-footer__link docs-footer__link--next"
-                href="{{ next_page.path }}"
+                href="{{ config.base_url }}{{ next_page.path }}"
                 data-docs-nav-next>
               <div class="docs-footer__label">
                 <div class="docs-footer__dir">下一篇</div>
@@ -117,7 +117,7 @@
           {% endif %}
           {% if prev_page %}
             <a class="docs-footer__link docs-footer__link--prev"
-                href="{{ prev_page.path }}"
+                href="{{ config.base_url }}{{ prev_page.path }}"
                 data-docs-nav-previous>
               <div class="docs-footer__label">
                 <div class="docs-footer__dir">上一篇</div>
