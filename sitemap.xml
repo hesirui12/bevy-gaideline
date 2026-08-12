@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    
+    
+    <url>
+        <loc>/</loc>
+        
+    </url>
+    
+    
+    
+    <url>
+        <loc>/learn/</loc>
+        
+    </url>
+    
+    
+    
+    <url>
+        <loc>/learn/quick-start/</loc>
+        
+    </url>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <url>
+        <loc>/learn/quick-start/getting-started/</loc>
+        
+    </url>
+    
+    
+    
+    <url>
+        <loc>/learn/quick-start/getting-started/apps/</loc>
+        
+    </url>
+    
+    
+    
+    <url>
+        <loc>/learn/quick-start/getting-started/bevy-ecs-tutorial/</loc>
+        
+    </url>
+    
+    
+    
+    <url>
+        <loc>/learn/quick-start/getting-started/ecs/</loc>
+        
+    </url>
+    
+    
+    
+    <url>
+        <loc>/learn/quick-start/getting-started/plugins/</loc>
+        
+    </url>
+    
+    
+    
+    <url>
+        <loc>/learn/quick-start/getting-started/resources/</loc>
+        
+    </url>
+    
+    
+    
+    <url>
+        <loc>/learn/quick-start/getting-started/setup/</loc>
+        
+    </url>
+    
+    
+    
+    <url>
+        <loc>/learn/quick-start/introduction/</loc>
+        
+    </url>
+    
+    
+    
+    <url>
+        <loc>/learn/quick-start/next-steps/</loc>
+        
+    </url>
+    
+    
+    
+    <url>
+        <loc>/learn/quick-start/plugin-development/</loc>
+        
+    </url>
+    
+    
+    
+    <url>
+        <loc>/learn/quick-start/troubleshooting/</loc>
+        
+    </url>
+    
+    
+</urlset>
