@@ -11,7 +11,7 @@ If you came here because you wanted to learn how to make 2D / 3D games, visualiz
 如果你来这里是想用 Bevy 制作 2D / 3D 游戏、可视化、用户界面或其他图形应用，那你来对地方了！就算不是，也请留下看看，我保证会很有趣。
 
 <h2>
-    <img src="/assets/whats_a_bevy.svg" class="docs-whats-a-bevy" alt="What's a BEVY?"/>
+    <img src="../../../assets/whats_a_bevy.svg" class="docs-whats-a-bevy" alt="What's a BEVY?"/>
 </h2>
 
 A bevy is a group of birds!
